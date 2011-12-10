@@ -2,6 +2,11 @@ import os, sys
 from setuptools import setup, find_packages
 from pkg_resources import parse_requirements
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 version = 'master'
 
